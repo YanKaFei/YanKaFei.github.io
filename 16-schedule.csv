@@ -1,0 +1,8 @@
+﻿workstream,start_month,end_month,condition
+permissions,1,1,planned
+model_tests,2,3,access_required
+rehearsal_calibration,2,3,clearance_required
+freeze_stimuli,4,4,calibration_required
+controlled_viewing,4,5,after_stimuli_frozen
+live_study,6,6,if_approved
+review_release,5,6,permissions_required
