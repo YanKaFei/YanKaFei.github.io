@@ -23,3 +23,13 @@ The static site opens locally from `index.html` or `en.html`. The demos use synt
 To verify the calculations for figures 3–5, extract `research-data.zip` and run `node reproduce.cjs` inside its `data` directory.
 
 © 2026 魏寅祺 / Wei Yinqi. 作品图像来自作者作品集。各开源项目适用其各自仓库的许可。Portfolio images are drawn from the author’s work. Software projects carry their own repository licences.
+
+## 浏览与交互 / Navigation
+
+首页剧照支持左右方向键、触摸滑动和缩略图选择。手动切换会暂停轮播，点播放键可以恢复。点击剧名查看大图，用左右方向键翻页，按 Esc 关闭。作品区可在索引和画廊之间切换，也可按剧场和 AI 影像筛选。开启系统的「减少动态效果」后，首页默认暂停轮播并关闭装饰性动效。
+
+Use the arrow keys, swipe, or choose a thumbnail to change the opening photograph. Manual selection pauses autoplay. Select the title to view a still, use the arrows to step through the gallery, and press Esc to close. The works index includes a grid view and category filters. Reduced motion pauses autoplay by default and disables decorative transitions.
+
+`site.css` 和 `site.js` 由 8 个静态页面共用。保留 `fonts/` 和根目录中的相对路径即可离线阅读，无需构建。标题字体使用 Noto Serif SC 子集和 Instrument Serif，授权文本见 `fonts/`。项目仓库和影片外链需要网络。
+
+All eight pages share `site.css` and `site.js`. Keep the relative paths and the `fonts/` directory intact. No build step is required. The bundled Noto Serif SC subset and Instrument Serif ship with their OFL licences in `fonts/`. External projects and films require an internet connection.
